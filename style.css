@@ -1,0 +1,403 @@
+/* @tailwind base;
+@tailwind components; */
+/* @tailwind utilities; */
+html {
+  font-family: "Gopher", sans-serif;
+}
+/* body {
+  width: 95vw;
+  font-family: "gopher", sans-serif;
+  color: #223614; soft gray text color
+  margin: 0 2rem; */
+
+h1, h2, h3, p, a {
+  color: #223614;
+}
+a {
+  display: block;
+}
+ img {
+  display: inline-block;
+ }
+
+.bold1 {
+  font-weight: 700;
+  font-size: 4.59rem;
+}
+.font-32 {
+  font-size: 2rem;
+}
+
+.small-box {
+   width: 100%;
+   height: 2rem;
+
+}
+.parent-position {
+  position: relative;
+}
+.left-postition {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4rem;
+}
+.right-position {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+.space-between {
+  display: flex;
+  justify-content: space-between;
+}
+.quarter-screen {
+  width: 30%;
+}
+
+.space-around {
+  display: flex;
+  justify-content: space-around;
+}
+
+.inline {
+  display: inline;
+}
+
+.header  {
+  margin-top: 2rem;
+  margin-left: 3rem;
+  margin-right: 3rem;
+}
+.image {
+  heigth: 2rem;
+}
+
+.d-flex {
+  display: flex;
+  gap: 5rem;
+}
+.height-1 {
+  height: 48.16rem;
+}
+.m-auto-1 {
+  margin: 2rem auto;
+}
+/* Basic styles for accordions */
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .accordion-toggle:checked ~ .accordion-content {
+            max-height: 500px; /* Arbitrary large number for smooth transition */
+        }
+        /* Hero section background image */
+        .hero-image {
+            background-image: url('https://via.placeholder.com');
+        }
+        /* Image collage background images */
+        .collage-image {
+            background-image: url('https://via.placeholder.com');
+            background-size: cover;
+        }
+        /* Specialty card images */
+        .specialty-image {
+            background-image: url('https://via.placeholder.com');
+            background-size: cover;
+        }
+        /* Wellness check section image */
+        .wellness-image {
+            background-image: url('https://via.placeholder.com');
+            background-size: cover;
+    }
+
+/* Hamburger icon */
+.hamburger {
+  cursor: pointer;
+  width: 30px;
+}
+.hamburger span {
+  display: block;
+  height: 3px;
+  margin: 6px 0;
+  background: #333;
+}
+
+/* Hidden menu */
+.hidden { display: none; }
+
+/* Accordion buttons */
+.accordion-btn {
+  background: #f1f1f1;
+  padding: 10px;
+  border: none;
+  text-align: left;
+  width: 100%;
+  cursor: pointer;
+}
+.panel {
+  display: none;
+  padding: 0 10px;
+}    
+.w {
+  width: 100%;
+}
+.gap-15 {
+  gap: 10rem;
+}
+.w-50 {
+ 
+  width: 100%;
+  overflow: hidden;
+  object-fit: cover;
+}
+
+.vw {
+  width: 100vh;
+  height: auto;
+}
+
+.full-hover {
+  border-top: 1px solid #223614;
+  margin-top: 5rem;
+  padding: 1.5rem 3rem;
+}
+
+.full-hover:hover {
+  background-color: #223614;
+  color: white;
+}
+
+.container {
+  width: 40rem;
+  max-height: 30rem%;
+  border: 1px solid black;
+  background-color: #E5E0DA;
+}
+.round-image {
+  width: 17rem;
+  height: 17rem;
+  border-radius: 50% ;
+  object-fit: cover;
+}
+.w-30 {
+  max-width: 30%;
+  border-radius: 40%;
+  
+}
+.w-h {
+  height: 40rem;
+  max-width: 100%;
+}
+@media (max-width: 500) {
+  .w-h {
+   height: 1rem;
+    width: 100%;
+  }
+}
+.py-30 {
+  padding: 8rem 16rem;
+}
+.white:hover {
+  color: #223614;
+}
+
+  .fade-up {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 0.8s ease;
+        }
+        .fade-up.show {
+        opacity: 1;
+        transform: translateY(0);
+        }
+
+        /* Mobile menu accordion */
+        #mobileMenu {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+        }
+        #mobileMenu.open {
+        max-height: 300px;
+ }
+ /* =========================
+   GLOBAL RESET
+========================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+
+/* =========================
+   REMOVE SIDE SPACING FROM COMMON WRAPPERS
+========================= */
+
+/* 
+
+/* =========================
+   FULL WIDTH SECTION OPTION
+   (Use when you want edge-to-edge layout)
+========================= */
+
+.full-bleed {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+}
+
+
+/* =========================
+   RESPONSIVE IMAGE SYSTEM
+========================= */
+
+.image-wrapper {
+  width: 100%;
+  max-width: 420px; /* controls desktop size */
+  aspect-ratio: 3 / 4;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+  border-radius: 45% 45% 0 0;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* =========================
+   RESPONSIVE IMAGE FOR HERO / LARGE IMAGES
+========================= */
+
+.hero-image-wrapper {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.hero-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 1024px) {
+
+  .image-wrapper {
+    max-width: 350px;
+    height: auto;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .image-wrapper {
+    max-width: 200px;
+    max-height: 19rem;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .image-wrapper {
+    max-width: 1900px;
+    max-height: 14rem;
+  }
+
+}
+
+
+/* =========================
+   FIX RANDOM SIDE GAPS FROM FLEX / GRID
+========================= */
+
+.row,
+.flex-row,
+.grid-row {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  gap: 0;
+}
+
+
+/* =========================
+   OPTIONAL: MAKE ALL IMAGES SAFE
+========================= */
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+.full-width-image {
+  width: 100vw;
+  height: auto;
+  margin-left: calc(-50vw + 50%);
+  overflow: hidden;
+  position: relative;
+}
+
+/* Image behavior */
+.full-width-image img {
+  width: 100vw;
+  height: 420;
+  object-fit: cover;
+  display: block;
+}
+
+/* =========================
+   RESPONSIVE HEIGHT CONTROL
+========================= */
+
+/* Large screens (desktops) */
+@media (min-width: 1024px) {
+  .full-width-image {
+    height: 25rem;
+  }
+
+}
+
+/* Medium screens (tablets) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .full-width-image {
+    height: 20rem;
+  }
+}
+
+/* Small screens (phones) */
+@media (max-width: 767px) {
+  .full-width-image {
+    height: 16rem;
+  }
+}
+
+/* Extra small phones */
+@media (max-width: 480px) {
+  .full-width-image {
+    height: 12rem;
+  }
+}
